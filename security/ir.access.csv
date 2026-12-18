@@ -1,0 +1,2 @@
+id,name,model_id,group_id/id,operation,domain
+access_test_module_user,test.module user,test.module,base.group_user,crud,
